@@ -1,0 +1,119 @@
+{
+  "siteName": "Discover Karachi",
+  "places": [
+    {
+      "id": 1,
+      "name": "Dolmen Mall Clifton",
+      "category": "shopping",
+      "type": "Shopping Mall",
+      "location": "Clifton",
+      "price": "$$",
+      "description": "Shopping mall with brands and cinema"
+    },
+    {
+      "id": 2,
+      "name": "Kolachi Restaurant",
+      "category": "restaurants",
+      "type": "Pakistani Food",
+      "location": "Do Darya",
+      "price": "$$",
+      "description": "Pakistani food with sea view"
+    },
+    {
+      "id": 3,
+      "name": "Clifton Beach",
+      "category": "attractions",
+      "type": "Beach",
+      "location": "Clifton",
+      "price": "Free",
+      "description": "Beach for walks and camel rides"
+    },
+    {
+      "id": 4,
+      "name": "Port Grand",
+      "category": "activities",
+      "type": "Food Street",
+      "location": "Native Jetty Bridge",
+      "price": "$$",
+      "description": "Food street with entertainment"
+    },
+    {
+      "id": 5,
+      "name": "Zamzama Street",
+      "category": "shopping",
+      "type": "Shopping Area",
+      "location": "DHA Phase 5",
+      "price": "$$",
+      "description": "Street with shops and cafes"
+    },
+    {
+      "id": 6,
+      "name": "Burns Road",
+      "category": "restaurants",
+      "type": "Food Street",
+      "location": "Saddar",
+      "price": "$",
+      "description": "Famous food street"
+    },
+    {
+      "id": 7,
+      "name": "Mohatta Palace",
+      "category": "attractions",
+      "type": "Museum",
+      "location": "Clifton",
+      "price": "$",
+      "description": "Museum with art"
+    },
+    {
+      "id": 8,
+      "name": "Karachi Eat Festival",
+      "category": "activities",
+      "type": "Festival",
+      "location": "Frere Hall",
+      "price": "$$",
+      "description": "Annual food festival"
+    },
+    {
+      "id": 9,
+      "name": "Empress Market",
+      "category": "shopping",
+      "type": "Market",
+      "location": "Saddar",
+      "price": "$",
+      "description": "Market for spices"
+    },
+    {
+      "id": 10,
+      "name": "The Patio",
+      "category": "restaurants",
+      "type": "Restaurant",
+      "location": "DHA",
+      "price": "$$$",
+      "description": "Upscale restaurant"
+    },
+    {
+      "id": 11,
+      "name": "Frere Hall",
+      "category": "attractions",
+      "type": "Historic Place",
+      "location": "Saddar",
+      "price": "Free",
+      "description": "Historic building with gardens"
+    },
+    {
+      "id": 12,
+      "name": "Sea View Beach",
+      "category": "activities",
+      "type": "Beach",
+      "location": "DHA Phase 8",
+      "price": "$",
+      "description": "Beach for horse riding"
+    }
+  ],
+  "categories": [
+    "shopping",
+    "restaurants",
+    "attractions",
+    "activities"
+  ]
+}
